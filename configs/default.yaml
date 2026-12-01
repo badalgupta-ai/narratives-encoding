@@ -1,0 +1,33 @@
+# Paths
+data_root: data/narratives      # where scripts/download_narratives.py puts the data
+cache_dir: cache
+results_dir: results
+
+# Narratives scans were all collected with TR = 1.5 s
+tr: 1.5
+stories: [pieman, tunnel, lucy, prettymouth]
+max_subjects_per_story: 15
+
+# Audio onset in seconds from scan start, per story. Stories not listed here
+# fall back to BIDS events.tsv. These values were set with
+# `narrenc check-alignment` (events.tsv says tunnel 3, lucy 3, prettymouth 0),
+# so the word-rate response peaks at +3 TRs in every story.
+stimulus_onset_s: {pieman: 0.0, tunnel: 0.0, lucy: 0.0, prettymouth: 4.5}
+
+atlas: {n_rois: 400, yeo_networks: 7, resolution_mm: 2}
+trim_trs: {start: 10, end: 5}    # drop onset transient and the tail
+delays: [1, 2, 3, 4, 5]          # FIR delays in TRs (1.5 to 7.5 s)
+
+text_model: gpt2
+context_tokens: 512
+keep_context: 256
+audio_model: facebook/wav2vec2-base
+audio_layer: 6
+resample: lanczos                # or "mean"
+
+alphas: {log10_min: 0, log10_max: 6, n: 13}
+semantic_layer: auto             # or an integer layer index
+max_crosssubject_per_story: 10
+n_permutations: 1000
+fdr_q: 0.05
+seed: 0

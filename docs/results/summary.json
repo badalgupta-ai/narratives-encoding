@@ -1,0 +1,21 @@
+{
+  "stories": [
+    "pieman",
+    "tunnel",
+    "lucy",
+    "prettymouth"
+  ],
+  "best_layer": "text_L8",
+  "n_parcels": 400,
+  "n_significant_fdr": 299,
+  "max_r": 0.4778407436253808,
+  "mean_r_significant": 0.201606958444125,
+  "median_fraction_of_ceiling_significant": 0.3539919600376574,
+  "modality_mean_r_significant": {
+    "baseline": 0.07951371466612608,
+    "semantic": 0.201606958444125,
+    "audio": 0.13111102675856193,
+    "semantic+audio": 0.2164952876262976,
+    "all": 0.2164130551692653
+  }
+}
