@@ -1,5 +1,8 @@
 # Brain Encoding of Naturalistic Stories
 
+[![tests](https://github.com/badalgupta-ai/narratives-encoding/actions/workflows/tests.yml/badge.svg)](https://github.com/badalgupta-ai/narratives-encoding/actions/workflows/tests.yml)
+![python](https://img.shields.io/badge/python-3.10%2B-blue) ![license](https://img.shields.io/badge/license-MIT-green)
+
 Predicting fMRI responses to spoken stories from language model and speech model features, using the open [Narratives](https://openneuro.org/datasets/ds002345) dataset (Nastase et al., 2021).
 
 People in the scanner just listened to stories. The question is how much of their brain activity can be predicted from *what they were hearing*, which parts of the brain track which kind of information, and how close the model gets to the best it could possibly do.
